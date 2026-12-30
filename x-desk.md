@@ -1,21 +1,21 @@
-X DESK 2026-12-29 01:15 UTC
-1 | 2026-12-28T15:46Z | David Bedingham scores a career-best 182 as South Africa close day three of the second Test against England on 405-9, leading by 385 runs | @cricbuzz @ICC @SkyCricket @bbctms @ProteasMenCSA @cricketcomau | https://x.com/ProteasMenCSA/status/2137575874257903649
-2 | 2026-12-28T15:20Z | BCCI appoints Ben Langley as Head of Sports Science and Medicine at the Centre of Excellence | @BCCI @cricbuzz | https://x.com/BCCI/status/2137569467773407346
-3 | 2026-12-28T15:39Z | Former Bangladesh captain Mashrafe Bin Mortaza is arrested in Dhaka along with his father | @cricbuzz | https://x.com/cricbuzz/status/2137574132233740790
-4 | 2026-12-28T06:48Z | Tom Blundell scores a century as New Zealand take a commanding position on day three of the Boxing Day Test against Australia at the MCG | @cricketcomau @BLACKCAPS @ICC | https://x.com/cricketcomau/status/2137440570351964512
-5 | 2026-12-28T13:19Z | South Africa name a full-strength ODI squad for the three-match series against England | @cricbuzz @ICC | https://x.com/cricbuzz/status/2137538948767666447
-6 | 2026-12-28T13:49Z | Brisbane Heat defeat Adelaide Strikers by three runs in a thriller at the Gabba in the BBL | @cricbuzz | https://x.com/cricbuzz/status/2137546554106052782
-7 | 2026-12-28T07:10Z | Steve Smith bowls an over in a Test match for the first time since 2023 during the Australia vs New Zealand game | @cricketcomau | https://x.com/cricketcomau/status/2137445959281819798
-8 | 2026-12-28T06:33Z | Vaibhav Sooryavanshi reflects on his first half-century on Indian soil after India's 3-0 T20I series sweep of Sri Lanka | @BCCI | https://x.com/BCCI/status/2137436643728511335
-9 | 2026-12-28T15:35Z | Marco Jansen brings up a half-century as South Africa extend their lead against England | @ProteasMenCSA @SkyCricket | https://x.com/ProteasMenCSA/status/2137573159612068185
-10 | 2026-12-28T23:53Z | New Zealand finish their second innings with Australia trailing by 146 runs early on day four of the MCG Test | @BLACKCAPS | https://x.com/BLACKCAPS/status/2137698386501369860
-11 | 2026-12-28T17:18Z | Delhi Capitals co-owner Parth Jindal says direct signings should not be introduced in the IPL as it would ruin the league | @mufaddal_vohra @cricbuzz | https://x.com/mufaddal_vohra/status/2137599165610045641
-12 | 2026-12-28T17:30Z | Alex Carey highlights Australia’s game plan heading into day four of the Boxing Day Test against New Zealand | @ICC | https://x.com/ICC/status/2137602116420354067
-13 | 2026-12-28T15:51Z | David Bedingham’s career-best 182 and Marco Jansen’s unbeaten fifty take South Africa’s lead to 385 at stumps | @cricbuzz | https://x.com/cricbuzz/status/2137577297012277747
-14 | 2026-12-28T16:57Z | India seek to apply lessons from their South Africa success ahead of the Women’s Champions Trophy 2027 | @ICC | https://x.com/ICC/status/2137593720375849431
-15 | 2026-12-28T23:26Z | David Bedingham’s best Test innings puts South Africa in a commanding position against England in Centurion | @ICC | https://x.com/ICC/status/2137691699606630690
-16 | 2026-12-28T22:53Z | Day three in Melbourne belonged to Tom Blundell as New Zealand made another WTC statement | @ICC | https://x.com/ICC/status/2137683368603193401
-17 | 2026-12-28T07:27Z | A dominant day three for the Kiwis as Tom Blundell makes history with his third ton in Australia | @cricketcomau | https://x.com/cricketcomau/status/2137450461368361022
-18 | 2026-12-28T08:44Z | BLACKCAPS share video from the dugout for Tom Blundell’s eighth Test century | @BLACKCAPS | https://x.com/BLACKCAPS/status/2137469793896690050
-19 | 2026-12-28T16:34Z | Sky Sports share all the best moments from day three of the second Test between England and South Africa | @SkyCricket | https://x.com/SkyCricket/status/2137587992608883190
-20 | 2026-12-28T15:56Z | Test Match Special ask if England still have a chance of making it 2-0 against South Africa at Centurion | @bbctms | https://x.com/bbctms/status/2137578320070156494
+X DESK 2026-12-30 01:15 UTC
+1 | 2026-12-29T13:08Z | South Africa beat England by 191 runs in the second Test at Centurion to level the series 1-1 | @ProteasMenCSA @SkyCricket @ICC @bbctms @cricbuzz @mufaddal_vohra | https://x.com/ProteasMenCSA/status/2137898611086147791
+2 | 2026-12-30T01:12Z | Steve Smith scores 84 as Australia fight back on day four of the MCG Test against New Zealand | @cricketcomau @ICC @BLACKCAPS | https://x.com/cricketcomau/status/2138080629090865375
+3 | 2026-12-29T22:34Z | South Africa women beat India women by 29 runs in the second T20I to level the series 1-1 | @ICC @StarSportsIndia @cricbuzz | https://x.com/ICC/status/2138041078184116707
+4 | 2026-12-29T16:38Z | James Rew has been added to England's squad as batting cover for the third Test against South Africa | @cricbuzz @SkyCricket @bbctms @ICC | https://x.com/cricbuzz/status/2137951500123160813
+5 | 2026-12-29T15:37Z | Aiden Markram fined 20 per cent of his match fee after throwing a bat that struck an England supporter | @bbctms | https://x.com/bbctms/status/2137936109363675500
+6 | 2026-12-29T17:31Z | ICC Women's Player Rankings update sees Shafali Verma climb to No.2 in T20I batting and Phoebe Litchfield to No.2 in ODI batting | @ICC | https://x.com/ICC/status/2137964738101629385
+7 | 2026-12-29T15:06Z | Yashasvi Jaiswal continues to pile on the runs in the Vijay Hazare Trophy, now on 664 | @cricbuzz | https://x.com/cricbuzz/status/2137928364732436937
+8 | 2026-12-29T15:17Z | Vijay Hazare Trophy 2026-27 knockouts schedule is released | @cricbuzz | https://x.com/cricbuzz/status/2137931054438858987
+9 | 2026-12-29T17:12Z | Shree Charani claims her 50th T20I wicket in 2026 | @cricbuzz @StarSportsIndia | https://x.com/cricbuzz/status/2137959949678575795
+10 | 2026-12-29T18:29Z | Tom Blundell relishes a second MCG Test ton in New Zealand’s clash against Australia | @ICC @BLACKCAPS @cricketcomau | https://x.com/ICC/status/2137979365246079044
+11 | 2026-12-30T00:11Z | Steve Smith takes a key wicket in the Australia vs New Zealand Test at the MCG | @cricketcomau | https://x.com/cricketcomau/status/2138065339367760363
+12 | 2026-12-29T14:30Z | South Africa’s fightback in Centurion sets the stage for a series decider in Cape Town | @ICC @ProteasMenCSA | https://x.com/ICC/status/2137919090950078819
+13 | 2026-12-29T16:46Z | Sree Charani takes her 50th T20I wicket of the year as Sune Luus departs in the India vs SA women's T20I | @StarSportsIndia | https://x.com/StarSportsIndia/status/2137953453427355844
+14 | 2026-12-29T15:30Z | Day 4 drama in the Australia vs New Zealand Test at the MCG as teams prepare for final day | @ICC | https://x.com/ICC/status/2137934210220638245
+15 | 2026-12-29T14:00Z | David Bedingham’s batting brilliance backed by South Africa’s pacers secures the win over England | @ICC | https://x.com/ICC/status/2137911552468766890
+16 | 2026-12-29T13:30Z | David Bedingham named player of the match for his superb knock in South Africa’s victory | @ProteasMenCSA | https://x.com/ProteasMenCSA/status/2137904090575258090
+17 | 2026-12-29T18:20Z | Cricbuzz shares highlights of a whirlwind knock in the India vs SA women's T20I | @cricbuzz | https://x.com/cricbuzz/status/2137977189618606401
+18 | 2026-12-29T16:35Z | Pakistan Cricket invites fans to New Year’s Eve fireworks and performances at Arbab Niaz Stadium | @TheRealPCB | https://x.com/TheRealPCB/status/2137950733664387569
+19 | 2026-12-29T16:57Z | 15-year-old Vihaan Binaykia develops a mathematical model to improve rain-affected targets in cricket | @CricCrazyJohns | https://x.com/CricCrazyJohns/status/2137956148414484943
+20 | 2026-12-29T18:43Z | India tour of Zimbabwe schedule is released (unconfirmed) | @mufaddal_vohra | https://x.com/mufaddal_vohra/status/2137982883570856026
