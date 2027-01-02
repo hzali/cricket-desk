@@ -1,11 +1,21 @@
-X DESK 2027-01-01 01:15 UTC
-1 | 2026-12-31T13:15:13Z | Five teams have secured direct qualification for the men’s cricket event at LA28: India, Australia, South Africa, Great Britain and hosts USA. | @ICC @BCCI @cricbuzz @cricinfo @cricketcomau | https://x.com/ICC/status/2138625020012478578
-2 | 2026-12-31T04:15:00Z | Former New Zealand captain Kane Williamson has been knighted for his services to cricket in the country’s New Year Honours list. | @cricinfo @bbctms | https://x.com/cricinfo/status/2138489072993894483
-3 | 2026-12-31T11:59:56Z | An all-round performance from Ben Stokes helps Adelaide Strikers head into 2027 in top spot in the BBL after beating Melbourne Stars. | @cricinfo @cricbuzz @SkyCricket @cricketcomau | https://x.com/cricinfo/status/2138606076144824685
-4 | 2026-12-31T14:07:41Z | England batter Asa Tribe reveals that acting quickly may have saved him from losing some of his eyesight after emergency surgery on Christmas Eve. | @cricbuzz @bbctms | https://x.com/cricbuzz/status/2138638223979200644
-5 | 2026-12-31T04:14:02Z | Australia staff insist Steve Smith and Nathan Lyon will play a big part in the side’s India assignment. | @ICC | https://x.com/ICC/status/2138488830038851711
-6 | 2026-12-31T14:25:20Z | The Proteas journey to Cape Town ahead of the final Test against England at Newlands with the series level. | @ProteasMenCSA | https://x.com/ProteasMenCSA/status/2138642666946433214
-7 | 2026-12-31T13:23:44Z | Men’s and women’s teams confirmed for direct qualification to LA28 Olympics cricket with fifth women’s spot to be decided later. | @cricbuzz | https://x.com/cricbuzz/status/2138627165763826167
-8 | 2026-12-31T17:39:59Z | Pakistan add Alex Ross to coaching staff as fielding coach in a consultancy role until the end of the New Zealand Tests. | @cricinfo | https://x.com/ahsannagi/status/2138691650650017926
-9 | 2026-12-31T20:34:42Z | The Aussies are locked in for the LA Olympics but some other big nations are yet to qualify. | @cricketcomau | https://x.com/cricketcomau/status/2138735619912482886
-10 | 2026-12-31T16:02:55Z | Team India have secured direct qualification for the LA Olympic Games 2028 as cricket returns to the Olympics. | @BCCI | https://x.com/BCCI/status/2138667224479285573
+X DESK 2027-01-02 01:15 UTC
+1 | 2027-01-01T14:20:10Z | Saim Ayub scored an unbeaten 264 off 141 balls, the highest List A score by a Pakistani and equalling Rohit Sharma's ODI record, helping Kingsmen Academy reach 537/4. | @cricbuzz @TheRealPCB | https://x.com/cricbuzz/status/2139003754804641841
+2 | 2027-01-01T13:30:01Z | Team India began their first training session of 2027 at Eden Gardens in Kolkata ahead of the ODI series against Zimbabwe. | @BCCI @mufaddal_vohra @CricCrazyJohns | https://x.com/BCCI/status/2138991135590605087
+3 | 2027-01-01T11:37:34Z | The Union Ministry of Sports has called a meeting of all IPL franchises in New Delhi on January 13 to discuss development of sports in the country. | @cricbuzz @CricCrazyJohns | https://x.com/cricbuzz/status/2138962834780573918
+4 | 2027-01-01T15:44:56Z | Matheesha Pathirana returns to Sri Lanka's T20I squad for the New Zealand series subject to fitness, with Pavan Rathnayake named captain. | @cricbuzz @ICC | https://x.com/cricbuzz/status/2139025087588417572
+5 | 2027-01-01T17:13:14Z | South Africa coach Shukri Conrad backed Aiden Markram despite the opener not scoring a Test century in 19 completed innings. | @cricbuzz | https://x.com/cricbuzz/status/2139047306288841051
+6 | 2027-01-01T15:30:30Z | ICC released updated Men's T20I Player Rankings to close out 2026, with standouts from the Centurion Test highlighted. | @ICC | https://x.com/ICC/status/2139021453131743368
+7 | 2027-01-01T17:30:30Z | Five teams have officially qualified for the men's cricket event at the LA28 Olympics. | @ICC | https://x.com/ICC/status/2139051652376105180
+8 | 2027-01-01T09:32:27Z | Sydney Sixers secured a last-ball New Year's Day victory over Melbourne Renegades in BBL|16. | @cricketcomau | https://x.com/cricketcomau/status/2138931347137929378
+9 | 2027-01-01T11:15:47Z | Hobart Hurricanes lost a third star to injury as a gun allrounder left the field on a stretcher during BBL|16. | @cricketcomau | https://x.com/cricketcomau/status/2138957352653246647
+10 | 2027-01-01T07:13:19Z | Mitch Starc's fitness for a return from injury in the Sydney Test decider against New Zealand remains under consideration. | @cricketcomau | https://x.com/cricketcomau/status/2138896334925303967
+11 | 2027-01-01T16:42:33Z | India batting coach Hrishikesh Kanitkar praised the massive impact of Virat Kohli and Rohit Sharma on the youngsters ahead of the Zimbabwe series. | @BCCI @ICC | https://x.com/BCCI/status/2139039585502195998
+12 | 2027-01-01T12:27:05Z | Brisbane Heat firmed their championship credentials with a win while Hurricanes suffered more injury pain on New Year's Day in BBL|16. | @cricketcomau | https://x.com/cricketcomau/status/2138975298209358189
+13 | 2027-01-01T16:14:56Z | Sri Lanka unveiled a revamped T20I squad led by new captain Pavan Rathnayake for the three-match series in New Zealand. | @ICC | https://x.com/ICC/status/2139032638228984119
+14 | 2027-01-01T14:47:29Z | Batting coach Hrishikesh Kanitkar lauded the influence of Virat Kohli and Rohit Sharma as crucial to India's CWC27 plans. | @ICC | https://x.com/ICC/status/2139010628199281097
+15 | 2027-01-01T10:25:14Z | Saim Ayub's 264 not out included 20 sixes and 18 fours, the fourth-most sixes in a List A innings and powering a record 537 total. | @TheRealPCB | https://x.com/TheRealPCB/status/2138944630607761443
+16 | 2027-01-01T13:30:01Z | Pakistan's T20I skipper Sahibzada Farhan finished 2026 atop the ICC Men's T20I Batting Rankings. | @ICC | https://x.com/ICC/status/2138991132516499592
+17 | 2027-01-01T16:02:03Z | Ben Duckett said England want to be tougher after their 191-run defeat to South Africa in Centurion. | @SkyCricket | https://x.com/SkyCricket/status/2139029395490611433
+18 | 2027-01-01T11:54:58Z | World No. 1 T20I batter Sahibzada Farhan discussed the domestic cricket grind behind his rise to the top. | @TheRealPCB | https://x.com/TheRealPCB/status/2138967214925787435
+19 | 2027-01-01T07:46:19Z | Fans shared their experience of welcoming 2027 at Arbab Niaz Stadium in Peshawar. | @TheRealPCB | https://x.com/TheRealPCB/status/2138904640959983920
+20 | 2027-01-01T15:20:22Z | Zimbabwe's Brad Evans expressed disappointment at being overlooked in T20 leagues around the world. | @cricbuzz | https://x.com/cricbuzz/status/2139018903565316190
